@@ -1,0 +1,106 @@
+# License
+
+This repository contains work produced for the AI and Cybersecurity course at the University of Luxembourg.
+
+## University of Luxembourg & Framework Attribution
+
+The implementations in this project build upon the **a4s-eval framework** developed by the University of Luxembourg's SerVal research group. The framework code itself is proprietary and is excluded from this repository.
+
+**Framework:** a4s-eval (AI and Automated Security-based Security Evaluation)  
+**Owner:** University of Luxembourg, SerVal Research Group  
+**Available:** Upon request from the SerVal research group
+
+The metric implementations contained herein (accuracy_metric.py, drift_metric.py) are designed to integrate with the a4s-eval framework but do not contain framework code.
+
+## User Work License
+
+The original implementations, notebooks, and documentation created by the author are licensed under:
+
+### Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA 4.0)
+
+#### You are free to:
+
+- **Share** — copy and redistribute the material in any medium or format
+- **Adapt** — remix, transform, and build upon the material for any purpose, even commercially
+- **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made
+
+#### Under the following terms:
+
+- **Attribution** — You must attribute the work in the manner specified by the author or licensor (but not in any way that suggests the licensor endorses you or your use)
+- **ShareAlike** — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original
+
+#### Notices:
+
+You do not have to comply with the license for elements of the material in the public domain or where your use is permitted by an applicable exception or limitation.
+
+No warranties are given. The license may not give you all of the permissions necessary for your intended use. For example, other rights such as publicity, privacy, or moral rights may limit how you use the material.
+
+---
+
+## Third-Party Acknowledgments
+
+This project uses the following third-party libraries:
+
+- **SciPy** - Statistical computation (BSD 3-Clause License)
+- **Pandas** - Data analysis (BSD 3-Clause License)
+- **NumPy** - Numerical computation (BSD 3-Clause License)
+- **PyTorch** - Tensor operations (BSD License)
+- **ONNX Runtime** - Model inference (MIT License)
+- **Matplotlib** - Data visualization (PSF)
+- **Scikit-learn** - Machine learning utilities (BSD 3-Clause License)
+
+## Derivative Works
+
+If you use this code or create derivative works, you must:
+
+1. **Attribute the original author** - Farhad Anwari
+2. **Attribute the University of Luxembourg** - As the educational institution
+3. **Attribute the SerVal Research Group** - As creators of the a4s-eval framework
+4. **Distribute derivative works** under the same CC-BY-SA 4.0 license
+
+## Dataset Restrictions
+
+The datasets used in experiments are proprietary and are excluded from this repository. The following are not included:
+
+- Lending Club Loan Dataset (LCLD)
+- Training/test data files
+- Pre-trained model files
+
+These datasets and models are available through their original sources or upon request from the author.
+
+---
+
+## Educational Use
+
+This work is provided for educational purposes. When using this code in academic contexts:
+
+- Cite: Anwari, F. "AI Security Metrics: Accuracy Monitoring and Data Drift Detection." AI and Cybersecurity Course, University of Luxembourg, 2025.
+- Acknowledge: University of Luxembourg, CYBERUS Master's Program
+- Reference: Supervisor - Prof. Maxime Cordy
+
+---
+
+## For More Information
+
+- **GitHub Repository:** https://github.com/farhadanwari/ai-security-metrics-project
+- **Author:** Farhad Anwari (https://github.com/farhadanwari)
+- **University:** University of Luxembourg (https://www.uni.lu/)
+- **Research Group:** SerVal (https://www.uni.lu/snt-en/research-groups/SerVal/)
+- **Course:** AI and Cybersecurity (CYBERUS Master's Program)
+
+---
+
+## Full License Text
+
+For the complete CC-BY-SA 4.0 license text, visit:  
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+---
+
+<div align="center">
+
+**Last Updated:** 2025-02-10  
+**License Version:** CC-BY-SA 4.0  
+**Dual-Licensed:** University IP Notice + Creative Commons
+
+</div>
