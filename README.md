@@ -49,11 +49,11 @@
 This project implements production-ready data drift detection and model accuracy metrics for monitoring AI systems in real-world environments. Built as part of the AI and Cybersecurity course, it demonstrates how to detect distribution shifts in data and measure model degradation due to drift.
 
 **Key Accomplishments:**
-- ✅ Implemented accuracy metric with batch processing capability
-- ✅ Developed data drift detection using K-S test (numerical) and Jensen-Shannon distance (categorical)
-- ✅ Comprehensive test suite with 100% validation coverage
-- ✅ Production notebook with multi-experiment analysis and sensitivity testing
-- ✅ Automated data visualization and result aggregation
+- Implemented accuracy metric with batch processing capability
+- Developed data drift detection using K-S test (numerical) and Jensen-Shannon distance (categorical)
+- Comprehensive test suite with 100% validation coverage
+- Production notebook with multi-experiment analysis and sensitivity testing
+- Automated data visualization and result aggregation
 
 ## Table of Contents
 
@@ -147,7 +147,7 @@ ai-security-metrics-project/
 
 ## Implementation Overview
 
-### Milestone 1: Accuracy Metric ✅
+### Milestone 1: Accuracy Metric
 **Objective:** Implement and validate model accuracy metric with batch processing
 
 **Deliverables:**
@@ -168,7 +168,7 @@ def accuracy(datashape, model, dataset, functional_model):
 
 ---
 
-### Milestone 2: Data Drift Metric ✅
+### Milestone 2: Data Drift Metric
 **Objective:** Detect distribution shifts in numerical and categorical features
 
 **Deliverables:**
@@ -194,7 +194,7 @@ def categorical_drift_test(x_ref, x_new):
 
 ---
 
-### Milestone 3: Production Experiments & Analysis ✅
+### Milestone 3: Production Experiments & Analysis
 **Objective:** Validate metrics with comprehensive multi-scenario experiments
 
 **Deliverables:**
@@ -208,11 +208,11 @@ def categorical_drift_test(x_ref, x_new):
 - Comprehensive visualization suite
 
 **Key Findings:**
-- ✅ Baseline drift: ~0.02 (negligible, no false positives)
-- ✅ Numerical drift detection: K-S score increased to 0.50 (p < 0.001)
-- ✅ Categorical drift detection: Jensen-Shannon score increased to 0.22
-- ✅ Model accuracy degradation: Up to 8% with categorical drift
-- ✅ Recommended alert threshold: 0.10 for production monitoring
+- Baseline drift: ~0.02 (negligible, no false positives)
+- Numerical drift detection: K-S score increased to 0.50 (p < 0.001)
+- Categorical drift detection: Jensen-Shannon score increased to 0.22
+- Model accuracy degradation: Up to 8% with categorical drift
+- Recommended alert threshold: 0.10 for production monitoring
 
 ---
 
@@ -264,13 +264,13 @@ pytest tests/ --cov=src --cov-report=html
 ```
 
 ### Test Scenarios
-- ✅ K-S test on identical distributions (score = 0.0)
-- ✅ K-S test on different distributions (score > 0.5)
-- ✅ Numerical feature drift detection
-- ✅ Categorical feature drift detection
-- ✅ NaN handling and edge cases
-- ✅ Metric non-NaN validation
-- ✅ Multi-feature aggregation
+- K-S test on identical distributions (score = 0.0)
+- K-S test on different distributions (score > 0.5)
+- Numerical feature drift detection
+- Categorical feature drift detection
+- NaN handling and edge cases
+- Metric non-NaN validation
+- Multi-feature aggregation
 
 ---
 
@@ -294,7 +294,7 @@ drift_metrics = data_drift_metric(data_shape, reference_dataset, test_dataset)
 for metric in drift_metrics:
     print(f"Feature {metric.feature_pid}: Drift Score = {metric.score:.4f}")
     if metric.score > 0.10:  # Alert threshold
-        print(f"  ⚠️ DRIFT DETECTED!")
+        print(f"  DRIFT DETECTED!")
 ```
 
 ### Example 2: Monitor Model Accuracy

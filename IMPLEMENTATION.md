@@ -70,12 +70,12 @@ def accuracy(datashape, model, dataset, functional_model):
 **File:** `tests/test_accuracy_metric.py`
 
 Test scenarios:
-- ✅ Metric generates valid output
-- ✅ Score is within valid range [0, 1]
-- ✅ Perfect predictions yield score = 1.0
-- ✅ Random predictions yield score ≈ 0.5
-- ✅ Batch processing produces consistent results
-- ✅ Timestamp is correctly extracted
+- Metric generates valid output
+- Score is within valid range [0, 1]
+- Perfect predictions yield score = 1.0
+- Random predictions yield score ≈ 0.5
+- Batch processing produces consistent results
+- Timestamp is correctly extracted
 
 #### 5. Results & Visualization
 **File:** `src/utils/plot_results.py`
@@ -278,11 +278,11 @@ Test 5-7: Feature Wrapper Tests
 - **Testing:** pytest with fixtures
 
 ### Validation Results
-- ✅ All 7 tests pass
-- ✅ No NaN propagation
-- ✅ Correct metric ranges
-- ✅ Edge case handling
-- ✅ Framework integration confirmed
+- All 7 tests pass
+- No NaN propagation
+- Correct metric ranges
+- Edge case handling
+- Framework integration confirmed
 
 ---
 
@@ -351,7 +351,7 @@ Validate drift metrics through comprehensive experiments on real-world datasets,
 ```
 Baseline Drift Score: 0.0200
 Model Accuracy: 0.8350
-Conclusion: ✅ Control group validates metric reliability
+Conclusion: Control group validates metric reliability
 ```
 
 **Section 4: Numerical Drift Injection**
@@ -371,9 +371,9 @@ Accuracy Drop: 0.21% (minimal for Random Forest)
 ```
 
 **Interpretation:**
-- ✅ K-S test correctly identified dramatic drift
-- ✅ Drift detected before model performance degradation
-- ✅ Random Forests relatively robust to linear shifts
+- K-S test correctly identified dramatic drift
+- Drift detected before model performance degradation
+- Random Forests relatively robust to linear shifts
 
 **Section 5: Categorical Drift Injection**
 - **Scenario:** Risk profile shift (grade distribution change)
@@ -385,16 +385,16 @@ Accuracy Drop: 0.21% (minimal for Random Forest)
 ```
 Baseline Jensen-Shannon: 0.0150
 Injected Jensen-Shannon: 0.2200  (1367% increase)
-Drift Detection: ✅ Clear signal
+Drift Detection: Clear signal
 Model Accuracy Before: 0.8350
 Model Accuracy After: 0.7670
 Accuracy Drop: 8.13% (significant)
 ```
 
 **Interpretation:**
-- ✅ Jensen-Shannon correctly identified distribution shift
-- ✅ Categorical drift more impactful than numerical
-- ✅ Model performance correlates with drift
+- Jensen-Shannon correctly identified distribution shift
+- Categorical drift more impactful than numerical
+- Model performance correlates with drift
 
 #### 3. Sensitivity Analysis
 
@@ -476,24 +476,24 @@ Level | Perturbation | Drift Score | Accuracy | Drop %
 #### 6. Key Conclusions
 
 **1. Baseline Validation:**
-- ✅ Drift metrics show zero false positives
-- ✅ Control group confirms metric reliability
-- ✅ Safe for production deployment
+- Drift metrics show zero false positives
+- Control group confirms metric reliability
+-  Safe for production deployment
 
 **2. Drift Detection Effectiveness:**
-- ✅ K-S test (numerical): Detects shifts with high confidence
-- ✅ Jensen-Shannon (categorical): Captures distribution changes
-- ✅ Both metrics provide early warning before accuracy degrades
+-  K-S test (numerical): Detects shifts with high confidence
+-  Jensen-Shannon (categorical): Captures distribution changes
+-  Both metrics provide early warning before accuracy degrades
 
 **3. Correlation Analysis:**
-- ✅ Data drift correlates with model performance loss
-- ✅ Drift detection enables proactive monitoring
-- ✅ Metrics predict performance issues
+-  Data drift correlates with model performance loss
+-  Drift detection enables proactive monitoring
+-  Metrics predict performance issues
 
 **4. Sensitivity & Robustness:**
-- ✅ Metric response proportional to perturbation
-- ✅ No instability or unexpected behavior
-- ✅ Suitable for production systems
+-  Metric response proportional to perturbation
+-  No instability or unexpected behavior
+-  Suitable for production systems
 
 **5. Recommendation:**
 - **Alert Threshold:** 0.10 (empirically validated)
@@ -516,16 +516,16 @@ Level | Perturbation | Drift Score | Accuracy | Drop %
 | P-Value | N/A | < 0.001 | N/A |
 | Accuracy | 0.8350 | 0.8140 | 0.7670 |
 | Drop % | 0.00 | 2.52 | 8.13 |
-| Conclusion | ✅ Safe | ✅ Detected | ✅ Detected |
+| Conclusion |  Safe |  Detected |  Detected |
 
 ---
 
 ## Overall Project Summary
 
 ### Milestones Completed
-- ✅ **Milestone 1:** Accuracy metric (implementation + tests)
-- ✅ **Milestone 2:** Data drift metric (K-S + Jensen-Shannon + tests)
-- ✅ **Milestone 3:** Production experiments (validation + analysis)
+-  **Milestone 1:** Accuracy metric (implementation + tests)
+-  **Milestone 2:** Data drift metric (K-S + Jensen-Shannon + tests)
+-  **Milestone 3:** Production experiments (validation + analysis)
 
 ### Deliverables
 - 2 metric implementations (accuracy, drift)

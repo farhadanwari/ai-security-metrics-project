@@ -88,20 +88,20 @@ This project builds upon the `a4s-eval` framework developed by the SerVal team. 
 This repository contains the following original implementations and analyses:
 
 #### Milestone 1: Accuracy Metric
-- ✅ Designed and implemented accuracy metric function
-- ✅ Framework integration with proper type hints
-- ✅ Batch processing capability
-- ✅ Result aggregation and visualization
-- ✅ Test suite development
+- Designed and implemented accuracy metric function
+- Framework integration with proper type hints
+- Batch processing capability
+- Result aggregation and visualization
+- Test suite development
 
 **File:** `src/metrics/accuracy_metric.py`
 
 #### Milestone 2: Data Drift Detection
-- ✅ Implemented K-S test for numerical feature drift
-- ✅ Implemented Jensen-Shannon distance for categorical drift
-- ✅ Robust NaN/missing value handling
-- ✅ Comprehensive test suite (7 test cases)
-- ✅ Documentation and usage examples
+- Implemented K-S test for numerical feature drift
+- Implemented Jensen-Shannon distance for categorical drift
+- Robust NaN/missing value handling
+- Comprehensive test suite (7 test cases)
+- Documentation and usage examples
 
 **Files:** 
 - `src/metrics/drift_metric.py` (implementation)
@@ -109,22 +109,22 @@ This repository contains the following original implementations and analyses:
 - `tests/test_ks_drift.py` (statistical validation)
 
 #### Milestone 3: Production Experiments & Analysis
-- ✅ Designed comprehensive experiment notebook
-- ✅ Baseline validation (control group testing)
-- ✅ Numerical drift injection experiments
-- ✅ Categorical drift injection experiments
-- ✅ Sensitivity analysis (8 perturbation levels)
-- ✅ Statistical significance testing
-- ✅ Performance correlation analysis
-- ✅ Automated visualization suite
-- ✅ Results aggregation and reporting
+- Designed comprehensive experiment notebook
+- Baseline validation (control group testing)
+- Numerical drift injection experiments
+- Categorical drift injection experiments
+- Sensitivity analysis (8 perturbation levels)
+- Statistical significance testing
+- Performance correlation analysis
+- Automated visualization suite
+- Results aggregation and reporting
 
 **File:** `notebooks/milestone3_experiments.ipynb`
 
 #### Utility Scripts & Tools
-- ✅ Developed `plot_results.py` for result visualization
-- ✅ Created `download_large_files.py` for dataset management
-- ✅ Implemented `convert_notebooks.py` - Jupyter to Markdown converter
+- Developed `plot_results.py` for result visualization
+- Created `download_large_files.py` for dataset management
+-  Implemented `convert_notebooks.py` - Jupyter to Markdown converter
 
 **Files:**
 - `src/utils/plot_results.py`
